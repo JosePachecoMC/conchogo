@@ -1,0 +1,29 @@
+# Identidad local de cada PC (nunca se versiona)
+.machine-id
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Temporales del sistema y del editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.swp
+
+# Capturas temporales generadas por tools/screens.mjs
+tools/shots/
