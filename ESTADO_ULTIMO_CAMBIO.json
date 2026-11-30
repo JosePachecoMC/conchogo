@@ -1,9 +1,9 @@
 {
   "ultima_pc": "PC-JOSE1",
-  "fecha_iso": "2026-11-30T05:42:00Z",
-  "commit_sha": "069963d",
-  "estado_git": "sincronizado: HEAD=origin/main=069963d; Git 2.56.1 instalado pero fuera del PATH de la sesion",
-  "archivo_auditoria": "docs/auditoria/2026-11-30_0142_PC-JOSE1.md",
-  "resumen_corto": "Token cifrado en Git, guia de sincronizacion y plantilla .env.vercel; commit pusheado y local sincronizado.",
-  "pendiente_siguiente": "Pedir SUPABASE_URL, SUPABASE_ANON_KEY, framework y project_ref; compartir la frase por canal seguro; anadir C:\\Program Files\\Git\\cmd al PATH."
+  "fecha_iso": "2026-11-30T19:24:00Z",
+  "commit_sha": "05de0e2",
+  "estado_git": "sincronizado: contenido de la sesion en 05de0e2; el commit de metadatos fija este SHA",
+  "archivo_auditoria": "docs/auditoria/2026-11-30_1524_PC-JOSE1.md",
+  "resumen_corto": "Memoria cerrada: pantallas integradas en 1.10 y avisos de PENDIENTE retirados; PDF de 28 paginas y DOCX verificados.",
+  "pendiente_siguiente": "Rehacer el modelo E-R, el contexto y los DFD; confirmar la bibliografia; validar las capturas con el docente."
 }
