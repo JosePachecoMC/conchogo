@@ -6,6 +6,9 @@
 .env.*
 !.env.example
 
+# Frase local para descifrar secrets/*.enc (nunca se versiona)
+.secret-passphrase
+
 # Dependencias
 node_modules/
 venv/

@@ -1,8 +1,9 @@
 {
   "ultima_pc": "PC-JOSE1",
-  "fecha_iso": "2026-11-30T05:25:26Z",
+  "fecha_iso": "2026-11-30T05:42:00Z",
   "commit_sha": "4e71422",
-  "archivo_auditoria": "docs/auditoria/2026-11-30_0125_PC-JOSE1.md",
-  "resumen_corto": "Repositorio de contexto sincronizado en GitHub; main reemplazado con autorizacion.",
-  "pendiente_siguiente": "Comenzar la programacion en enero de 2027."
+  "estado_git": "git-no-disponible-en-esta-pc; cambios locales sin commitear ni pushear",
+  "archivo_auditoria": "docs/auditoria/2026-11-30_0142_PC-JOSE1.md",
+  "resumen_corto": "Token cifrado para compartir por Git, guia de sincronizacion y plantilla .env.vercel para importar en Vercel.",
+  "pendiente_siguiente": "Instalar Git y hacer commit/push; pedir SUPABASE_URL, SUPABASE_ANON_KEY, framework y project_ref; compartir la frase por canal seguro."
 }

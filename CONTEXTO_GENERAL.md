@@ -14,6 +14,13 @@ ConchoGo es una plataforma web que conecta pasajeros con motoconchistas en Hato 
 - Bitácora: `docs/auditoria/HISTORIAL_GLOBAL.md` e informes `YYYY-MM-DD_HHMM_<PC-ID>.md`.
 - Reglas operativas completas: `AGENTS.md`.
 
+## Gestión de secretos compartidos
+
+- Los secretos nunca se versionan en claro: `.env`, `.env.*`, `.secret-passphrase` y `.machine-id` están en `.gitignore`.
+- Para compartirlos entre PCs se versiona únicamente `secrets/*.enc`, cifrado con `tools/secret-store.mjs` (AES-256-GCM + scrypt). Git sigue siendo el único servidor de archivos.
+- La frase de descifrado se entrega por un canal seguro, fuera de GitHub, y se guarda en `.secret-passphrase` en cada PC.
+- Procedimiento detallado y credenciales de Supabase: `C:\Users\Administrator\Desktop\ConchoGo_Guia_IA_y_Secretos.md` (archivo local, no versionado).
+
 ## Stack de la aplicación (distinto del mecanismo de sincronización)
 
 - Frontend: React.
