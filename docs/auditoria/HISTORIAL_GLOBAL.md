@@ -5,8 +5,8 @@
 ## 2026-11-30 · PC-JOSE1 (secreto de Supabase y guía de sincronización)
 
 - **Resumen:** Token `sbp_` de Supabase guardado en claro solo en `.env` y cifrado en `secrets/supabase.env.enc` para distribuirlo por Git sin publicarlo.
-- **Avance:** Se creó `tools/secret-store.mjs` (AES-256-GCM + scrypt), se generó una frase local ignorada por Git, se verificó cifrado/descifrado y se documentó el protocolo completo en un MD del Escritorio. Se actualizó `CONTEXTO_GENERAL.md`. Se añadió `.env.vercel` como plantilla de importación para Vercel, sin credenciales reales.
-- **Pendiente:** Git no está en el PATH: hacer commit/push local; pedir `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `framework` y `project_ref`; compartir la frase por canal seguro. No se hizo ninguna edición en la base de datos.
+- **Avance:** Se creó `tools/secret-store.mjs` (AES-256-GCM + scrypt), se generó una frase local ignorada por Git, se verificó cifrado/descifrado y se documentó el protocolo completo en un MD del Escritorio. Se actualizó `CONTEXTO_GENERAL.md`. Se añadió `.env.vercel` como plantilla de importación para Vercel, sin credenciales reales. Git se usó con ruta absoluta (2.56.1, no en PATH): commit `069963d` pusheado, `HEAD = origin/main`, sin divergencia.
+- **Pendiente:** Pedir `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `framework` y `project_ref` (no aparecen en carpetas locales ni en chats); compartir la frase por canal seguro; añadir `C:\Program Files\Git\cmd` al PATH. No se hizo ninguna edición en la base de datos.
 - **Detalle:** [2026-11-30_0142_PC-JOSE1.md](./2026-11-30_0142_PC-JOSE1.md)
 
 ## 2026-11-30 · PC-JOSE1 (sincronización con GitHub)

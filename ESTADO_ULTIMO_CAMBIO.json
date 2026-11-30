@@ -1,9 +1,9 @@
 {
   "ultima_pc": "PC-JOSE1",
   "fecha_iso": "2026-11-30T05:42:00Z",
-  "commit_sha": "4e71422",
-  "estado_git": "git-no-disponible-en-esta-pc; cambios locales sin commitear ni pushear",
+  "commit_sha": "069963d",
+  "estado_git": "sincronizado: HEAD=origin/main=069963d; Git 2.56.1 instalado pero fuera del PATH de la sesion",
   "archivo_auditoria": "docs/auditoria/2026-11-30_0142_PC-JOSE1.md",
-  "resumen_corto": "Token cifrado para compartir por Git, guia de sincronizacion y plantilla .env.vercel para importar en Vercel.",
-  "pendiente_siguiente": "Instalar Git y hacer commit/push; pedir SUPABASE_URL, SUPABASE_ANON_KEY, framework y project_ref; compartir la frase por canal seguro."
+  "resumen_corto": "Token cifrado en Git, guia de sincronizacion y plantilla .env.vercel; commit pusheado y local sincronizado.",
+  "pendiente_siguiente": "Pedir SUPABASE_URL, SUPABASE_ANON_KEY, framework y project_ref; compartir la frase por canal seguro; anadir C:\\Program Files\\Git\\cmd al PATH."
 }
