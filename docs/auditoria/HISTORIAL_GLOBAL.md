@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-11-30 · PC-JOSE1 (cierre de la memoria y pantallas)
+
+- **Resumen:** La memoria quedó cerrada: se retiraron los avisos explicativos de `[PENDIENTE]` y la tabla de pantallas de 1.10 se sustituyó por las dos capturas aportadas (app del pasajero y panel de administración).
+- **Avance:** Se convirtieron las capturas a PNG, se integraron en web, Markdown, DOCX y PDF con pies de figura y una nota de alcance (pago en efectivo, sin comisión). Se actualizaron el verificador y el Anexo A con los nombres P01–P12 en infinitivo. Verificación: 0 errores, PDF de 28 páginas y DOCX de 8 imágenes y 20 tablas; quedan 6 `[PENDIENTE]` (cinco diagramas y bibliografía). Se sincronizaron las copias de contexto `ConchoGo-memoria.md` y `ConchoGo-completo.md`.
+- **Pendiente:** Rehacer el modelo E-R, el contexto y los DFD; confirmar la bibliografía; validar las capturas con el docente.
+- **Detalle:** [2026-11-30_1524_PC-JOSE1.md](./2026-11-30_1524_PC-JOSE1.md)
+
 ## 2026-11-30 · PC-JOSE1 (secreto de Supabase y guía de sincronización)
 
 - **Resumen:** Token `sbp_` de Supabase guardado en claro solo en `.env` y cifrado en `secrets/supabase.env.enc` para distribuirlo por Git sin publicarlo.

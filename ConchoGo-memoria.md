@@ -5,7 +5,7 @@
 > Estado: las secciones 1.1 y 1.1.1 son transcripción literal del texto proporcionado.
 > Las secciones 1.1.2, 1.2.1, 1.3, 1.4, 1.5 y 1.5.1–1.5.2 se completaron con el PDF adjunto
 > `MotoUber_actualizado.pdf` (3 páginas), adaptando el nombre a ConchoGo.
-> Las secciones 1.2, 1.6, 1.10 y 1.11 son **borradores propuestos** a partir del dossier; 1.2.1 se amplió con el estudio de factibilidad del MVP proporcionado posteriormente.
+> Las secciones 1.2, 1.6 y 1.11 son **borradores propuestos** a partir del dossier; 1.10 integra las pantallas aportadas y una propuesta de reportes; 1.2.1 se amplió con el estudio de factibilidad del MVP proporcionado posteriormente.
 > Los bloques `[PENDIENTE: ...]` señalan datos que solo tú puedes confirmar.
 
 ---
@@ -105,7 +105,7 @@ Cuatro puntos deben resolverse antes de programar:
 3. **Mapas y distancia.** Google Maps cobra al superar el crédito mensual y pide tarjeta para activarse. Para el MVP se usa Leaflet con OpenStreetMap (gratis) y la fórmula de Haversine multiplicada por 1.3 para aproximar la distancia por calles. Es suficiente para estimar la tarifa.
 4. **Pagos.** Las pasarelas exigen empresa constituida y cobran comisión. En el MVP el pago es **en efectivo, directo al conductor**; la aplicación solo registra monto y estado, sin manejar dinero ni requerir cuenta bancaria. `metodo = efectivo`.
 
-**Corrección de seguridad.** El formulario de registro no debe mostrar el campo `rol`: si el usuario puede elegirlo, cualquiera se registra como administrador. El rol lo asigna el servidor (por defecto `pasajero`) y el administrador da de alta a los motoconchistas después de verificar su licencia. Esta corrección se refleja en P01, P02 y en la pantalla «Registrar cuenta» del apartado 1.10.
+**Corrección de seguridad.** El formulario de registro no debe mostrar el campo `rol`: si el usuario puede elegirlo, cualquiera se registra como administrador. El rol lo asigna el servidor (por defecto `pasajero`) y el administrador da de alta a los motoconchistas después de verificar su licencia. Esta corrección se refleja en P01, P02 y en la pantalla de registro del apartado 1.10.
 
 **Operacional.** El riesgo principal es el círculo demanda–oferta: sin conductores no hay viajes y sin viajes los conductores no usan la aplicación. Se realizó una observación parcial del servicio informal en Hato Mayor; todavía no se completó la medición de cuatro semanas. Como siguiente paso se propone trabajar con un sector y entre 10 y 15 motoconchistas para medir viajes solicitados, aceptados y tiempo de llegada.
 
@@ -226,20 +226,21 @@ Disponible en `ConchoGo-completo.md`: análisis 1FN, 2FN y 3FN, más script SQL.
 
 ### 1.10. Diseño de pantallas y reporte
 
-Las pantallas se derivan de los procesos P01–P12 y los campos del diccionario de datos.
+Las pantallas se derivan de los procesos P01–P12 y de los campos definidos en el diccionario de datos. El diseño se organiza en dos vistas complementarias: la aplicación móvil del pasajero y el panel de administración web.
 
-| Pantalla | Procesos | Campos principales | Filtros o validaciones |
-|---|---|---|---|
-| Iniciar sesión | P02 | `correo`, `contrasena` | Credenciales válidas; el servidor toma el rol de la cuenta. |
-| Registrar cuenta | P01 | `nombre`, `correo`, `telefono`, `contrasena`, `licencia` si es motoconchista | Correo único; licencia única. El servidor asigna `rol = pasajero`; el administrador crea las cuentas de motoconchista. |
-| Solicitar viaje | P03, P08 | `origen`, `destino`, `distancia_km`, `tarifa` | Distancia y tarifa mayores o iguales a cero. |
-| Buscar conductores | P04 | `disponibilidad` de `motoconchista`, ubicación aproximada | `disponibilidad = TRUE`, cercanía geográfica. |
-| Asignar conductor | P05 | `id_viaje`, `id_motoconchista`, `estado` | Un solo conductor acepta; estado `asignado`. |
-| Gestionar viaje | P07 | `id_viaje`, `estado`, `fecha_solicitud`, `fecha_fin` | Transiciones válidas del catálogo de estados. |
-| Registrar pagos | P09 | `id_pago`, `monto`, `metodo = efectivo`, `estado` | `monto >= 0`; el administrador corrige o anula el registro por incidencia. |
-| Calificar servicio | P10 | `puntuacion`, `comentario`, `fecha` | Un viaje recibe una sola calificación. |
-| Controlar perfiles | P12 | Usuarios, viajes, pagos y reportes | Filtrable por rol, estado y rango de fechas. |
-| Gestionar patrocinio | P11 | `nombre_empresa`, `tipo_acuerdo`, `monto`, `fecha_inicio`, `fecha_fin` | Estado del acuerdo y vigencia. |
+**Aplicación móvil del pasajero.** Recorre el registro y el acceso (P01, P02), la solicitud del viaje con origen, destino y precio estimado (P03, P08), la búsqueda y asignación del motoconchista (P04, P05), el seguimiento del trayecto (P07), el registro del pago (P09) y la calificación del servicio (P10). La figura 2 reúne las ocho pantallas del flujo.
+
+![Ocho pantallas de la aplicación móvil de ConchoGo para el pasajero: bienvenida, inicio de sesión, registro, solicitud de viaje, detalle y pago, búsqueda de conductor, conductor en camino y viaje completado con calificación](assets/img/pantallas-app-pasajero.png)
+
+*Figura 2. Pantallas de la aplicación móvil del pasajero: acceso, registro, solicitud, pago, seguimiento y calificación.*
+
+**Panel de administración.** Concentra el control de perfiles (P12), la gestión del patrocinio (P11) y los reportes de viajes, pagos y reputación. Incluye el acceso restringido, el tablero de indicadores, las listas de usuarios y motoconchistas, el historial de viajes, el mapa, los reportes y la configuración de tarifas. La figura 3 muestra el conjunto.
+
+![Panel de administración web de ConchoGo: inicio de sesión restringido, tablero de indicadores, usuarios, motoconchistas, viajes, reportes y configuración](assets/img/pantallas-panel-admin.png)
+
+*Figura 3. Panel de administración web: acceso, tablero, usuarios, motoconchistas, viajes, reportes y configuración.*
+
+**Alcance del prototipo.** Ambas figuras son propuestas visuales y no capturas de una versión en producción. En el MVP el pago se registra en efectivo y la plataforma no retiene comisión; por eso los métodos de transferencia y tarjeta, así como los indicadores de comisión que aparecen en el mockup, se conservan solo como referencia de una etapa posterior y quedan fuera del alcance validado.
 
 **Reportes**
 
@@ -249,8 +250,6 @@ Las pantallas se derivan de los procesos P01–P12 y los campos del diccionario 
 | Pagos registrados por viaje | `estado` del pago, `fecha_pago`, `id_motoconchista` | `id_viaje`, `id_pago`, `monto`, `metodo = efectivo`, `estado`. |
 | Reputación de conductores | `puntuacion`, `fecha` | `id_motoconchista`, promedio de `puntuacion`, comentarios. |
 | Patrocinios y convenios | `estado` del acuerdo, `fecha_inicio`, `fecha_fin`, `tipo_acuerdo` | `id_acuerdo`, `nombre_empresa`, `monto`, vigencia. |
-
-> **Nota.** `[PENDIENTE: sustituir esta propuesta por capturas o bocetos reales si el docente los requiere.]`
 
 ### 1.11. Cronograma de trabajo
 
@@ -285,5 +284,5 @@ Propuesta de doce semanas, con inicio en enero de 2027 y término a inicios de a
 | 1.7. Especificaciones de procesos | ✅ Reutilizable del dossier |
 | 1.8. Diccionario de datos | ✅ Reutilizable del dossier |
 | 1.9. Normalización de tablas | ◑ Modelo E-R pendiente de rehacer |
-| 1.10. Diseño de pantallas y reporte | ◑ Propuesta completa · confirmar si se requieren capturas |
+| 1.10. Diseño de pantallas y reporte | ✅ Pantallas integradas (app del pasajero y panel de administración) · reportes propuestos |
 | 1.11. Cronograma de trabajo | ✅ 12 semanas · enero a inicios de abril de 2027 |
