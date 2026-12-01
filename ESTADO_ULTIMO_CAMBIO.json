@@ -1,9 +1,9 @@
 {
-  "ultima_pc": "PC-JOSE2",
-  "fecha_iso": "2026-12-01T07:28:03Z",
-  "commit_sha": "2d6fed6 (auditoría de PC-JOSE2, fijado en commit posterior)",
-  "estado_git": "sincronizado: clon en 0cbf4a2, commit de cierre 2d6fed6 pusheado a origin/main; sin divergencia; secretos locales ignorados por Git",
-  "archivo_auditoria": "docs/auditoria/2026-11-30_2328_PC-JOSE2.md",
-  "resumen_corto": "PC-JOSE2 clonó el repositorio desde GitHub, restauró las credenciales locales cifradas y corrigió el puntero rezagado de estado.",
-  "pendiente_siguiente": "Fijar SHA del cierre; confirmar framework (Vite recomendado); rehacer diagramas y confirmar bibliografía; regenerar DOCX; añadir Git al PATH en PC-JOSE1; rotar secretos si se expusieron; programar en enero de 2027."
+  "ultima_pc": "PC-JOSE1",
+  "fecha_iso": "2026-12-01T04:35:00Z",
+  "commit_sha": "8cb5a78",
+  "estado_git": "sincronizado: contenido de la sesion en 8cb5a78; el commit de metadatos fija este SHA; se aplico pull --rebase de los cambios de PC-JOSE2",
+  "archivo_auditoria": "docs/auditoria/2026-12-01_0035_PC-JOSE1.md",
+  "resumen_corto": "Cronograma real integrado en 1.11 con sus 20 actividades y 10 semanas; memoria regenerada y verificada sin errores.",
+  "pendiente_siguiente": "Rehacer el modelo E-R, el contexto y los DFD; confirmar la bibliografia y el ano del cronograma si el centro lo pide; decidir el framework (Vite recomendado); rotar secretos si se expusieron; programar en enero de 2027."
 }
