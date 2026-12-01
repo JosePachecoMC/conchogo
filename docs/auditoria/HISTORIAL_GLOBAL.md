@@ -5,8 +5,8 @@
 ## 2026-11-30 · PC-JOSE2 (clon del repositorio y alta de la PC)
 
 - **Resumen:** Esta laptop se conectó al servidor Git, descargó todos los archivos versionados y registró su sección de auditoría como PC-JOSE2.
-- **Avance:** Se creó `.machine-id` local con el nombre confirmado por el usuario, se clonó `conchogo` en `main` con `HEAD = origin/main = 0cbf4a2` sin divergencia, se descifró el blob de Supabase en un `.env` ignorado por Git y se corrigió el puntero `ESTADO_ULTIMO_CAMBIO.json`, que estaba rezagado en `abd8470`.
-- **Pendiente:** Fijar el SHA del commit de cierre; confirmar `[PENDIENTE: framework]` (Vite recomendado); diagramas E-R/contexto/DFD y bibliografía; rotar secretos si se expusieron; programación en enero de 2027.
+- **Avance:** Se creó `.machine-id` local con el nombre confirmado por el usuario, se clonó `conchogo` en `main` con `HEAD = origin/main = 0cbf4a2` sin divergencia, se descifró el blob de Supabase en un `.env` ignorado por Git y se corrigió el puntero `ESTADO_ULTIMO_CAMBIO.json`, que estaba rezagado en `abd8470`. Se inició sesión en GitHub con Git Credential Manager (cuenta `JosePachecoMC`) y se pusheó el commit de cierre `2d6fed6`.
+- **Pendiente:** Confirmar `[PENDIENTE: framework]` (Vite recomendado); diagramas E-R/contexto/DFD y bibliografía; rotar secretos si se expusieron; programación en enero de 2027.
 - **Detalle:** [2026-11-30_2328_PC-JOSE2.md](./2026-11-30_2328_PC-JOSE2.md)
 
 ## 2026-11-30 · PC-JOSE1 (cierre de la memoria y pantallas)

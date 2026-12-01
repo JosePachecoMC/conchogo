@@ -1,8 +1,8 @@
 {
   "ultima_pc": "PC-JOSE2",
   "fecha_iso": "2026-12-01T07:28:03Z",
-  "commit_sha": "0cbf4a2 (base del clon; SHA del commit de cierre pendiente de fijar)",
-  "estado_git": "sincronizado: HEAD=origin/main=0cbf4a2 al clonar en PC-JOSE2; sin divergencia; secretos locales ignorados por Git",
+  "commit_sha": "2d6fed6 (auditoría de PC-JOSE2, fijado en commit posterior)",
+  "estado_git": "sincronizado: clon en 0cbf4a2, commit de cierre 2d6fed6 pusheado a origin/main; sin divergencia; secretos locales ignorados por Git",
   "archivo_auditoria": "docs/auditoria/2026-11-30_2328_PC-JOSE2.md",
   "resumen_corto": "PC-JOSE2 clonó el repositorio desde GitHub, restauró las credenciales locales cifradas y corrigió el puntero rezagado de estado.",
   "pendiente_siguiente": "Fijar SHA del cierre; confirmar framework (Vite recomendado); rehacer diagramas y confirmar bibliografía; regenerar DOCX; añadir Git al PATH en PC-JOSE1; rotar secretos si se expusieron; programar en enero de 2027."
