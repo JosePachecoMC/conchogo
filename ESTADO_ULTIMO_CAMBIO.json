@@ -1,9 +1,9 @@
 {
-  "ultima_pc": "PC-JOSE1",
-  "fecha_iso": "2026-11-30T05:42:00Z",
-  "commit_sha": "abd8470",
-  "estado_git": "sincronizado: HEAD=origin/main=abd8470; Git 2.56.1 instalado pero fuera del PATH de la sesion",
-  "archivo_auditoria": "docs/auditoria/2026-11-30_0142_PC-JOSE1.md",
-  "resumen_corto": "Credenciales Supabase cifradas en Git, .env.vercel listo para importar, guia y auditoria actualizadas.",
-  "pendiente_siguiente": "Confirmar framework (Vite recomendado); compartir la frase por canal seguro; anadir C:\\Program Files\\Git\\cmd al PATH; rotar secretos si se expusieron en el chat."
+  "ultima_pc": "PC-JOSE2",
+  "fecha_iso": "2026-12-01T07:28:03Z",
+  "commit_sha": "0cbf4a2 (base del clon; SHA del commit de cierre pendiente de fijar)",
+  "estado_git": "sincronizado: HEAD=origin/main=0cbf4a2 al clonar en PC-JOSE2; sin divergencia; secretos locales ignorados por Git",
+  "archivo_auditoria": "docs/auditoria/2026-11-30_2328_PC-JOSE2.md",
+  "resumen_corto": "PC-JOSE2 clonó el repositorio desde GitHub, restauró las credenciales locales cifradas y corrigió el puntero rezagado de estado.",
+  "pendiente_siguiente": "Fijar SHA del cierre; confirmar framework (Vite recomendado); rehacer diagramas y confirmar bibliografía; regenerar DOCX; añadir Git al PATH en PC-JOSE1; rotar secretos si se expusieron; programar en enero de 2027."
 }
