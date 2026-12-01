@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-12-01 · PC-JOSE1 (cronograma real en la memoria)
+
+- **Resumen:** Se integró el cronograma aportado en 1.11, con 20 actividades distribuidas en 10 semanas de octubre a diciembre, en lugar de la tabla propuesta de enero–abril de 2027.
+- **Avance:** Se añadió `cronograma-conchogo.png` como figura 4 en web/MD y figura 9 en DOCX/PDF, con un análisis por fases. Se ajustó el generador para mostrar la imagen al 75 % del ancho útil y se actualizó el verificador. Se hicieron `pull --rebase` previo por los cambios de PC-JOSE2 y regeneración de los cuatro entregables. Verificación: 0 errores, PDF de 29 páginas, DOCX con 9 imágenes y 19 tablas.
+- **Pendiente:** Rehacer diagramas, confirmar bibliografía y el año del cronograma si el centro lo pide, y decidir el framework (Vite recomendado).
+- **Detalle:** [2026-12-01_0035_PC-JOSE1.md](./2026-12-01_0035_PC-JOSE1.md)
+
 ## 2026-11-30 · PC-JOSE2 (clon del repositorio y alta de la PC)
 
 - **Resumen:** Esta laptop se conectó al servidor Git, descargó todos los archivos versionados y registró su sección de auditoría como PC-JOSE2.

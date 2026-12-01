@@ -5,7 +5,7 @@
 > Estado: las secciones 1.1 y 1.1.1 son transcripción literal del texto proporcionado.
 > Las secciones 1.1.2, 1.2.1, 1.3, 1.4, 1.5 y 1.5.1–1.5.2 se completaron con el PDF adjunto
 > `MotoUber_actualizado.pdf` (3 páginas), adaptando el nombre a ConchoGo.
-> Las secciones 1.2, 1.6 y 1.11 son **borradores propuestos** a partir del dossier; 1.10 integra las pantallas aportadas y una propuesta de reportes; 1.2.1 se amplió con el estudio de factibilidad del MVP proporcionado posteriormente.
+> Las secciones 1.2 y 1.6 son **borradores propuestos** a partir del dossier; 1.10 integra las pantallas aportadas y una propuesta de reportes; 1.11 integra el cronograma proporcionado; 1.2.1 se amplió con el estudio de factibilidad del MVP proporcionado posteriormente.
 > Los bloques `[PENDIENTE: ...]` señalan datos que solo tú puedes confirmar.
 
 ---
@@ -253,15 +253,13 @@ Las pantallas se derivan de los procesos P01–P12 y de los campos definidos en 
 
 ### 1.11. Cronograma de trabajo
 
-Propuesta de doce semanas, con inicio en enero de 2027 y término a inicios de abril de 2027.
+El cronograma proporcionado organiza veinte actividades en diez semanas, de la semana 1 de octubre a la semana 2 de diciembre. Cada actividad se marca con una X en la semana en que se ejecuta; la figura 4 reproduce el cronograma original.
 
-| Fase | Semanas | Actividades | Entregable |
-|---|---|---|---|
-| 1. Análisis | 1–2 | Recopilación de la historia, entrevistas y lista de acontecimientos. | Declaración de propósitos y lista de 21 acontecimientos. |
-| 2. Diseño | 3–4 | Modelo E-R, contexto y DFD por niveles. | Diagramas y diccionario de datos. |
-| 3. Desarrollo | 5–8 | Interfaz React, API y base de datos relacional. | Versión funcional de los procesos P01–P12. |
-| 4. Pruebas | 9–10 | Verificación de flujos, estados y normalización. | Correcciones y verificación sin errores. |
-| 5. Entrega | 11–12 | Documentación, pantallas, reportes y edición impresa. | Memoria completa, dossier y diagramas en carta. |
+![Cronograma de actividades de ConchoGo: veinte actividades distribuidas en diez semanas, desde octubre 1 hasta diciembre 2, con una X en cada semana de ejecución](assets/img/cronograma-conchogo.png)
+
+*Figura 4. Cronograma de actividades de ConchoGo: veinte actividades distribuidas entre la semana 1 de octubre y la semana 2 de diciembre.*
+
+**Lectura del cronograma.** La planificación, la historia de ConchoGo, la misión, la visión, los valores y el organigrama se concentran en octubre. La investigación preliminar, el estudio de factibilidad, los usuarios, los procesos y el modelo ambiental se extienden de la última semana de octubre a la primera de noviembre. El diseño del sistema —contexto, declaración de propósitos, lista de acontecimientos, DFD por niveles, especificaciones, normalización y diccionario de datos— se desarrolla principalmente en noviembre, y el diseño de pantallas y reportes cierra ese mes. El prototipo se elabora en la primera semana de diciembre; las pruebas y correcciones ocupan las dos últimas semanas, y la entrega y presentación del proyecto se reservan para la semana final.
 
 ---
 
@@ -285,4 +283,4 @@ Propuesta de doce semanas, con inicio en enero de 2027 y término a inicios de a
 | 1.8. Diccionario de datos | ✅ Reutilizable del dossier |
 | 1.9. Normalización de tablas | ◑ Modelo E-R pendiente de rehacer |
 | 1.10. Diseño de pantallas y reporte | ✅ Pantallas integradas (app del pasajero y panel de administración) · reportes propuestos |
-| 1.11. Cronograma de trabajo | ✅ 12 semanas · enero a inicios de abril de 2027 |
+| 1.11. Cronograma de trabajo | ✅ Cronograma proporcionado · 10 semanas · octubre a diciembre |
