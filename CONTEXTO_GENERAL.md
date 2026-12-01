@@ -51,7 +51,7 @@ ConchoGo es una plataforma web que conecta pasajeros con motoconchistas en Hato 
 
 ## Estado global
 
-- Esta carpeta contiene **solo archivos de contexto** y queda limpia para iniciar la programación en enero de 2027. No incluye código, dependencias ni entregables.
-- Los entregables (`ConchoGo-Memoria.pdf`, `ConchoGo-Memoria.docx`, web generada y `ConchoGo-completo.md`) y sus fuentes (`src/`, `tools/`, `assets/`) permanecen en `C:\Users\Administrator\Documents\Default Project` y se incorporarán a este repositorio cuando se decida.
+- Esta carpeta contiene los archivos de contexto y, desde el 2026-12-01, también las copias regeneradas de `ConchoGo-Memoria.docx` y `ConchoGo-Memoria.pdf`. No incluye código ni dependencias.
+- Las fuentes editables (`src/`, `tools/`, `assets/`) y la web generada permanecen en `C:\Users\Administrator\Documents\Default Project`; los entregables DOCX/PDF se copian aquí tras regenerarlos.
 - Pendientes vigentes de la memoria: rehacer modelo E-R, diagrama de contexto, DFD nivel 1 y DFD 2A/2B/2C; capturas o bocetos reales de pantallas; confirmar ediciones, años y URLs de la bibliografía.
 - Nota: el DOCX de `Default Project` quedó abierto en Word y debe regenerarse con las últimas marcas cuando se cierre.

@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-12-01 · PC-JOSE1 (entregables incorporados al repositorio)
+
+- **Resumen:** Se subieron al repositorio las copias regeneradas de `ConchoGo-Memoria.docx` y `ConchoGo-Memoria.pdf`.
+- **Avance:** Verificadas por SHA-256 contra `Default Project` (idénticas) y pusheadas en `1df1fc5`; se actualizó `CONTEXTO_GENERAL.md` para reflejar que los entregables ya viven también aquí.
+- **Pendiente:** Los mismos de la sesión 0035: diagramas, bibliografía, framework y programación.
+- **Detalle:** [2026-12-01_0035_PC-JOSE1.md](./2026-12-01_0035_PC-JOSE1.md)
+
 ## 2026-12-01 · PC-JOSE1 (cronograma real en la memoria)
 
 - **Resumen:** Se integró el cronograma aportado en 1.11, con 20 actividades distribuidas en 10 semanas de octubre a diciembre, en lugar de la tabla propuesta de enero–abril de 2027.
