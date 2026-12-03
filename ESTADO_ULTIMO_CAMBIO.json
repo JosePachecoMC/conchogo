@@ -1,9 +1,9 @@
 {
   "ultima_pc": "PC-JOSE1",
-  "fecha_iso": "2026-12-01T05:35:05Z",
-  "commit_sha": "1df1fc5",
-  "estado_git": "sincronizado: contenido en 1df1fc5; este commit de metadatos fija el SHA; sin divergencia",
-  "archivo_auditoria": "docs/auditoria/2026-12-01_0035_PC-JOSE1.md",
-  "resumen_corto": "Memoria regenerada (DOCX y PDF) incorporada al repositorio y verificada contra Default Project.",
-  "pendiente_siguiente": "Rehacer diagramas E-R/contexto/DFD; confirmar bibliografia y ano del cronograma; decidir framework (Vite recomendado); rotar secretos si se expusieron; programar en enero de 2027."
+  "fecha_iso": "2026-12-03T07:06:38Z",
+  "commit_sha": "3dc60ad",
+  "estado_git": "sincronizado: contenido en 3dc60ad; este commit de metadatos fija el SHA; sin divergencia",
+  "archivo_auditoria": "docs/auditoria/2026-12-03_0306_PC-JOSE1.md",
+  "resumen_corto": "Memoria actualizada: base de datos en el diagrama de contexto y especificaciones de 1.7 con cuatro preguntas.",
+  "pendiente_siguiente": "Validar o rehacer los DFD 1, 2A, 2B y 2C; confirmar ediciones, años y URLs de la bibliografia; decidir framework (Vite recomendado) y programar en enero de 2027."
 }
