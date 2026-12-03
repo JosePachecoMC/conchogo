@@ -1,9 +1,9 @@
 {
   "ultima_pc": "PC-JOSE1",
-  "fecha_iso": "2026-12-03T07:06:38Z",
-  "commit_sha": "3dc60ad",
-  "estado_git": "sincronizado: contenido en 3dc60ad; este commit de metadatos fija el SHA; sin divergencia",
+  "fecha_iso": "2026-12-03T18:25:30Z",
+  "commit_sha": "a6f00a3",
+  "estado_git": "sincronizado: contenido en a6f00a3; este commit de metadatos fija el SHA; sin divergencia",
   "archivo_auditoria": "docs/auditoria/2026-12-03_0306_PC-JOSE1.md",
-  "resumen_corto": "Memoria actualizada: base de datos en el diagrama de contexto y especificaciones de 1.7 con cuatro preguntas.",
+  "resumen_corto": "Memoria actualizada: base de datos separada del proceso en el contexto y especificaciones de 1.7 con cuatro preguntas.",
   "pendiente_siguiente": "Validar o rehacer los DFD 1, 2A, 2B y 2C; confirmar ediciones, años y URLs de la bibliografia; decidir framework (Vite recomendado) y programar en enero de 2027."
 }
