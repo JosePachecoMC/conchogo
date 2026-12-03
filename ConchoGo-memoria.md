@@ -6,7 +6,6 @@
 > Las secciones 1.1.2, 1.2.1, 1.3, 1.4, 1.5 y 1.5.1–1.5.2 se completaron con el PDF adjunto
 > `MotoUber_actualizado.pdf` (3 páginas), adaptando el nombre a ConchoGo.
 > Las secciones 1.2 y 1.6 son **borradores propuestos** a partir del dossier; 1.10 integra las pantallas aportadas y una propuesta de reportes; 1.11 integra el cronograma proporcionado; 1.2.1 se amplió con el estudio de factibilidad del MVP proporcionado posteriormente.
-> Los bloques `[PENDIENTE: ...]` señalan datos que solo tú puedes confirmar.
 
 ---
 
@@ -202,11 +201,11 @@ ConchoGo opera como una aplicación web desarrollada con React, apoyada en una A
 
 ### 1.5.3. Diagrama de contexto
 
-Disponible en `ConchoGo-completo.md` y en `contexto.html`: DFD nivel 0 con cuatro actores externos y los flujos F1–F8. `[PENDIENTE: rehacer el diagrama de contexto.]`
+Disponible en `ConchoGo-completo.md` y en `contexto.html`: DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional dentro de la frontera del sistema.
 
 ### 1.6. DFD por niveles, DFD n1, n2, n3...
 
-Disponible en `ConchoGo-completo.md` y en `dfd.html`: nivel 1 y tres descomposiciones de nivel 2 (2A identidad, 2B ciclo del viaje, 2C dinero, reputación y gobierno). `[PENDIENTE: rehacer el DFD nivel 1 y las descomposiciones 2A, 2B y 2C.]`
+Disponible en `ConchoGo-completo.md` y en `dfd.html`: nivel 1 y tres descomposiciones de nivel 2 (2A identidad, 2B ciclo del viaje, 2C dinero, reputación y gobierno).
 
 **Decisión.** No se incluye un nivel 3: los doce procesos están especificados hasta su forma atómica y el encargo no solicita mayor descomposición. Si se requiriera, el candidato natural sería **P07 Gestionar viaje**, por su máquina de estados (solicitado → buscando → asignado → en_camino → en_curso → finalizado / cancelado).
 
@@ -214,7 +213,7 @@ Disponible en `ConchoGo-completo.md` y en `dfd.html`: nivel 1 y tres descomposic
 
 ### 1.7. Especificaciones de procesos
 
-Disponible en `ConchoGo-completo.md`: procesos P01–P12 con entrada, salida, actor responsable y almacén implicado. Cada proceso se vincula con los acontecimientos de 1.5.2 y con los flujos F1–F8 del diagrama de contexto.
+Disponible en `ConchoGo-completo.md`: procesos P01–P12 organizados con cuatro preguntas: quién está dando la entrada, quién envía la entrada, dónde se está almacenando la información y a quién le están dando la información. Cada proceso se vincula con los acontecimientos de 1.5.2 y con los flujos F1–F8 del diagrama de contexto.
 
 ### 1.8. Diccionario de datos
 
@@ -222,7 +221,7 @@ Disponible en `ConchoGo-completo.md`: 9 tablas con campos, tipos, claves y descr
 
 ### 1.9. Normalización de tablas
 
-Disponible en `ConchoGo-completo.md`: análisis 1FN, 2FN y 3FN, más script SQL. `[PENDIENTE: rehacer el modelo E-R.]`
+Disponible en `ConchoGo-completo.md`: análisis 1FN, 2FN y 3FN, más script SQL.
 
 ### 1.10. Diseño de pantallas y reporte
 

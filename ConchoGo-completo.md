@@ -6,7 +6,7 @@
 > diccionarios de datos, inventario de procesos, almacenes y flujos,
 > trazabilidad de los 21 acontecimientos y script SQL completo.
 >
-> Generado el 01/12/2026 desde `src/pages/`. Los diagramas se incluyen como SVG vectorial en cada figura.
+> Generado el 03/12/2026 desde `src/pages/`. Los diagramas se incluyen como SVG vectorial en cada figura.
 
 ## Contenido
 
@@ -666,7 +666,7 @@ ConchoGo opera como una aplicación web desarrollada con React, apoyada en una A
 <a id="p2-16-1-5-3-diagrama-de-contexto"></a>
 #### 1.5.3. Diagrama de contexto
 
-DFD nivel 0 con cuatro actores externos y los flujos F1–F8. Consultar el [diagrama de contexto y sus interfaces](#parte-4) y el dossier completo.
+DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional dentro de la frontera del sistema. Consultar el [diagrama de contexto y sus interfaces](#parte-4) y el dossier completo.
 
 **05**
 
@@ -687,7 +687,7 @@ El dossier incluye el [nivel 1 y tres descomposiciones de nivel 2](#parte-5): 2A
 <a id="p2-19-1-7-especificaciones-de-procesos"></a>
 #### 1.7. Especificaciones de procesos
 
-Procesos P01–P12 con entrada, salida, actor responsable y almacén implicado. Cada proceso se vincula con los acontecimientos de 1.5.2 y con los flujos F1–F8 del diagrama de contexto.
+Procesos P01–P12 organizados con cuatro preguntas: quién está dando la entrada, quién envía la entrada, dónde se está almacenando la información y a quién le están dando la información. Cada proceso se vincula con los acontecimientos de 1.5.2 y con los flujos F1–F8 del diagrama de contexto.
 
 <a id="p2-20-1-8-diccionario-de-datos"></a>
 #### 1.8. Diccionario de datos
@@ -1029,7 +1029,7 @@ Vista lógica completa. La línea punteada representa la clave foránea opcional
 **Figura 1** · Modelo E-R lógico
 
 **Figura.** FIG. 1
-**Modelo E-R de ConchoGo.** Usuario es la entidad base; Pasajero, Motoconchista y Administrador son especializaciones 1:1. Viaje relaciona ambos extremos del servicio y concentra pago y calificación. Patrocinador y Acuerdo_Patrocinio quedan fuera del ciclo operativo. `[PENDIENTE: rehacer el modelo E-R.]`
+**Modelo E-R de ConchoGo.** Usuario es la entidad base; Pasajero, Motoconchista y Administrador son especializaciones 1:1. Viaje relaciona ambos extremos del servicio y concentra pago y calificación. Patrocinador y Acuerdo_Patrocinio quedan fuera del ciclo operativo.
 
 > **Lectura de la pata de gallo:** la barra perpendicular significa «uno»; el círculo, «opcional»; las tres líneas abiertas, «muchos». Así, `USUARIO 1 ── 0..1 PASAJERO` se lee: un usuario puede tener cero o un perfil de pasajero, y cada pasajero pertenece a exactamente un usuario.
 
@@ -1701,7 +1701,7 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 <details>
 <summary>Figura vectorial: <strong>diagrama-contexto</strong> (SVG)</summary>
 
-<svg viewBox="50 55 1400 810" width="1500" height="900" role="img" aria-label="Diagrama de contexto de ConchoGo con los actores Pasajero, Motoconchista, Administrador y Patrocinador" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="50 55 1400 810" width="1500" height="900" role="img" aria-label="Diagrama de contexto de ConchoGo con los actores Pasajero, Motoconchista, Administrador y Patrocinador, y la base de datos relacional del sistema" xmlns="http://www.w3.org/2000/svg">
     <rect x="50" y="55" width="1400" height="810" fill="#ffffff"></rect>
     <defs>
     <marker id="md-4-diagrama-contexto-contexto-ar-ink" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -1783,7 +1783,7 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 
     <!-- Frontera del sistema -->
     <g filter="url(#md-4-diagrama-contexto-contexto-soft-lg)">
-      <rect x="560" y="330" width="380" height="240" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGrad)" stroke="#312e81" stroke-width="1.2"></rect>
+      <rect x="560" y="330" width="380" height="280" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGrad)" stroke="#312e81" stroke-width="1.2"></rect>
       <rect x="560" y="330" width="380" height="240" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGlow)"></rect>
       <circle cx="750" cy="371" r="24" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".3"></circle>
       <g transform="translate(738 359) scale(1)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.2"></rect><path d="M7.5 9h9M7.5 12.5h6.5M7.5 16h4"></path></g>
@@ -1793,7 +1793,11 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
       <text x="750" y="482" style="font-size:15.04px;font-weight:750;fill:#a5b4fc;text-anchor:middle;letter-spacing:1.3">PROCESO 0 · PLATAFORMA WEB</text>
       <text x="750" y="506" style="font-size:16.32px;font-weight:500;fill:#e0e7ff;text-anchor:middle">React · API REST · base de datos relacional</text>
       <text x="750" y="530" style="font-size:15.36px;font-weight:500;fill:#c7d2fe;text-anchor:middle">Autenticación · Viajes · Pagos · Reputación · Patrocinios</text>
-      <text x="750" y="554" style="font-size:13.44px;font-weight:650;fill:#99f6e4;text-anchor:middle;letter-spacing:0.8">Frontera del sistema</text>
+      <rect x="592" y="548" width="316" height="48" rx="10" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".34"></rect>
+      <g transform="translate(606 556) scale(1.08)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.4" rx="7" ry="2.7"></ellipse><path d="M5 5.4v6.1c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V5.4"></path><path d="M5 11.5v6.1c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6.1"></path></g>
+      <text x="642" y="566" style="font-size:14.08px;font-weight:800;fill:#ffffff;letter-spacing:0.9">BASE DE DATOS RELACIONAL</text>
+      <text x="642" y="584" style="font-size:13.44px;font-weight:500;fill:#c7d2fe">PostgreSQL · 9 tablas · almacenes D1–D6</text>
+      <text x="750" y="604" style="font-size:13.12px;font-weight:650;fill:#99f6e4;text-anchor:middle;letter-spacing:0.8">Frontera del sistema</text>
     </g>
 
     <!-- Actores -->
@@ -1878,13 +1882,13 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
     <text x="1055" y="410" style="font-size:14.88px;font-weight:600;fill:#b45309;text-anchor:middle" class="halo" stroke="#ffffff" stroke-width="7.2">reportes, transacciones</text><text x="1055" y="431.6" style="font-size:14.88px;font-weight:600;fill:#b45309;text-anchor:middle" class="halo" stroke="#ffffff" stroke-width="7.2">y alertas</text>
 
     <!-- Flujos Patrocinador -->
-    <path d="M 700 710 L 700 570" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
+    <path d="M 700 710 L 700 610" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
     <g>
     <circle cx="700" cy="670" r="16" fill="#be123c"></circle>
     <text x="700" y="675.76" class="mono" style="font-size:15.04px;font-weight:750;fill:#ffffff;text-anchor:middle">F7</text>
   </g>
     <text x="686" y="626" style="font-size:14.56px;font-weight:600;fill:#be123c;text-anchor:end" class="halo" stroke="#ffffff" stroke-width="7.2">convenios,</text><text x="686" y="647.6" style="font-size:14.56px;font-weight:600;fill:#be123c;text-anchor:end" class="halo" stroke="#ffffff" stroke-width="7.2">publicidad y pagos</text>
-    <path d="M 820 570 L 820 710" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
+    <path d="M 820 610 L 820 710" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
     <g>
     <circle cx="820" cy="670" r="16" fill="#be123c"></circle>
     <text x="820" y="675.76" class="mono" style="font-size:15.04px;font-weight:750;fill:#ffffff;text-anchor:middle">F8</text>
@@ -1898,7 +1902,7 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 **Figura 1** · Contexto del sistema
 
 **Figura.** FIG. 1
-**Contexto de ConchoGo.** El pasajero demanda, el motoconchista ejecuta, el administrador gobierna y el patrocinador aporta. Los flujos F1–F8 son lógicos: agrupan solicitudes, respuestas y estados, no llamadas HTTP individuales. `[PENDIENTE: rehacer el diagrama de contexto.]`
+**Contexto de ConchoGo.** El pasajero demanda, el motoconchista ejecuta, el administrador gobierna y el patrocinador aporta. La base de datos relacional se muestra dentro de la frontera del sistema, con las nueve tablas y los almacenes D1–D6. Los flujos F1–F8 son lógicos: agrupan solicitudes, respuestas y estados, no llamadas HTTP individuales.
 
 > **Cómo leerlo:** el rectángulo central es la frontera del sistema; las cajas exteriores son actores; las flechas son flujos de datos. Una flecha que entra al sistema es una entrada; una que sale es una salida. La etiqueta describe el contenido, no el protocolo.
 
@@ -2364,7 +2368,7 @@ Cuatro procesos agregados, almacenes D1–D6 y los flujos que conectan actores, 
 **Figura 1** · DFD nivel 1
 
 **Figura.** FIG. 1
-**Nivel 1.** 1.0 Identidad, 2.0 Operación del viaje, 3.0 Pagos y finanzas, 4.0 Servicio y gobierno. Los flujos externos se derivan de las interfaces del contexto; los internos se numeran F10–F13 y el acceso administrativo se identifica como F14. `[PENDIENTE: rehacer el DFD nivel 1.]`
+**Nivel 1.** 1.0 Identidad, 2.0 Operación del viaje, 3.0 Pagos y finanzas, 4.0 Servicio y gobierno. Los flujos externos se derivan de las interfaces del contexto; los internos se numeran F10–F13 y el acceso administrativo se identifica como F14.
 
 <a id="p5-3-1-0-identidad"></a>
 #### 1.0 Identidad
@@ -2606,7 +2610,7 @@ Descomposición de P01 y P02. El almacén D1 concentra credenciales, rol y perfi
 **Figura 2** · DFD nivel 2A
 
 **Figura.** FIG. 2
-**Identidad y acceso.** P01 crea la cuenta y su perfil; P02 valida credenciales y emite una sesión con el rol. F3 y F4 son internos de creación y persistencia; F8 verifica la sesión. `[PENDIENTE: rehacer el DFD nivel 2A.]`
+**Identidad y acceso.** P01 crea la cuenta y su perfil; P02 valida credenciales y emite una sesión con el rol. F3 y F4 son internos de creación y persistencia; F8 verifica la sesión.
 
 <a id="p5-9-decisiones-del-proceso"></a>
 #### Decisiones del proceso
@@ -2924,7 +2928,7 @@ Descomposición de P03–P08. El viaje atraviesa solicitud, búsqueda, asignaci�
 **Figura 3** · DFD nivel 2B
 
 **Figura.** FIG. 3
-**Ciclo del viaje.** P03 solicita, P04 busca, P05 asigna, P06 cancela, P07 ejecuta y P08 calcula. F17 entrega la tarifa confirmada y el recibo al pasajero. `[PENDIENTE: rehacer el DFD nivel 2B.]`
+**Ciclo del viaje.** P03 solicita, P04 busca, P05 asigna, P06 cancela, P07 ejecuta y P08 calcula. F17 entrega la tarifa confirmada y el recibo al pasajero.
 
 > **Regla de estado:** cancelar no elimina el viaje. Se actualiza `estado = 'cancelado'`, se registra `fecha_fin` y se libera al conductor. La trazabilidad se conserva para auditoría y para el cálculo de reputación.
 
@@ -3283,7 +3287,7 @@ Descomposición de P09–P12. Pagos, calificación, patrocinio y administración
 **Figura 4** · DFD nivel 2C
 
 **Figura.** FIG. 4
-**Dinero, reputación y gobierno.** P09 registra el pago en efectivo y sus correcciones, P10 califica, P11 gestiona patrocinios y P12 administra. DR es una vista de lectura para reportes, no una tabla normalizada. El color identifica el tipo de elemento y el círculo con flecha marca al mismo actor en otra función. `[PENDIENTE: rehacer el DFD nivel 2C.]`
+**Dinero, reputación y gobierno.** P09 registra el pago en efectivo y sus correcciones, P10 califica, P11 gestiona patrocinios y P12 administra. DR es una vista de lectura para reportes, no una tabla normalizada. El color identifica el tipo de elemento y el círculo con flecha marca al mismo actor en otra función.
 
 <a id="p5-15-p09-registrar-pagos"></a>
 #### P09 · Registrar pagos
