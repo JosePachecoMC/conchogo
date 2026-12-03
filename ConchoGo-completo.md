@@ -666,7 +666,7 @@ ConchoGo opera como una aplicación web desarrollada con React, apoyada en una A
 <a id="p2-16-1-5-3-diagrama-de-contexto"></a>
 #### 1.5.3. Diagrama de contexto
 
-DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional dentro de la frontera del sistema. Consultar el [diagrama de contexto y sus interfaces](#parte-4) y el dossier completo.
+DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional como almacén separado del proceso, fuera de su frontera. Consultar el [diagrama de contexto y sus interfaces](#parte-4) y el dossier completo.
 
 **05**
 
@@ -1701,7 +1701,7 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 <details>
 <summary>Figura vectorial: <strong>diagrama-contexto</strong> (SVG)</summary>
 
-<svg viewBox="50 55 1400 810" width="1500" height="900" role="img" aria-label="Diagrama de contexto de ConchoGo con los actores Pasajero, Motoconchista, Administrador y Patrocinador, y la base de datos relacional del sistema" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="50 55 1400 810" width="1500" height="900" role="img" aria-label="Diagrama de contexto de ConchoGo con los actores Pasajero, Motoconchista, Administrador y Patrocinador, y la base de datos relacional como almacén separado del proceso" xmlns="http://www.w3.org/2000/svg">
     <rect x="50" y="55" width="1400" height="810" fill="#ffffff"></rect>
     <defs>
     <marker id="md-4-diagrama-contexto-contexto-ar-ink" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
@@ -1783,21 +1783,29 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 
     <!-- Frontera del sistema -->
     <g filter="url(#md-4-diagrama-contexto-contexto-soft-lg)">
-      <rect x="560" y="330" width="380" height="280" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGrad)" stroke="#312e81" stroke-width="1.2"></rect>
-      <rect x="560" y="330" width="380" height="240" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGlow)"></rect>
+      <rect x="560" y="330" width="380" height="230" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGrad)" stroke="#312e81" stroke-width="1.2"></rect>
+      <rect x="560" y="330" width="380" height="200" rx="20" fill="url(#md-4-diagrama-contexto-contexto-sysGlow)"></rect>
       <circle cx="750" cy="371" r="24" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-opacity=".3"></circle>
       <g transform="translate(738 359) scale(1)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.2"></rect><path d="M7.5 9h9M7.5 12.5h6.5M7.5 16h4"></path></g>
       <text x="750" y="410" style="font-size:43.2px;font-weight:750;fill:#ffffff;text-anchor:middle;letter-spacing:-0.4">ConchoGo</text>
       <text x="750" y="448" style="font-size:13.76px;font-weight:700;fill:#c7d2fe;text-anchor:middle;letter-spacing:1.7">SISTEMA DE MOVILIDAD URBANA</text>
       <line x1="612" y1="461" x2="888" y2="461" stroke="#ffffff" stroke-opacity=".2"></line>
       <text x="750" y="482" style="font-size:15.04px;font-weight:750;fill:#a5b4fc;text-anchor:middle;letter-spacing:1.3">PROCESO 0 · PLATAFORMA WEB</text>
-      <text x="750" y="506" style="font-size:16.32px;font-weight:500;fill:#e0e7ff;text-anchor:middle">React · API REST · base de datos relacional</text>
+      <text x="750" y="506" style="font-size:16.32px;font-weight:500;fill:#e0e7ff;text-anchor:middle">React · API REST</text>
       <text x="750" y="530" style="font-size:15.36px;font-weight:500;fill:#c7d2fe;text-anchor:middle">Autenticación · Viajes · Pagos · Reputación · Patrocinios</text>
-      <rect x="592" y="548" width="316" height="48" rx="10" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".34"></rect>
-      <g transform="translate(606 556) scale(1.08)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.4" rx="7" ry="2.7"></ellipse><path d="M5 5.4v6.1c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7V5.4"></path><path d="M5 11.5v6.1c0 1.5 3.1 2.7 7 2.7s7-1.2 7-2.7v-6.1"></path></g>
-      <text x="642" y="566" style="font-size:14.08px;font-weight:800;fill:#ffffff;letter-spacing:0.9">BASE DE DATOS RELACIONAL</text>
-      <text x="642" y="584" style="font-size:13.44px;font-weight:500;fill:#c7d2fe">PostgreSQL · 9 tablas · almacenes D1–D6</text>
-      <text x="750" y="604" style="font-size:13.12px;font-weight:650;fill:#99f6e4;text-anchor:middle;letter-spacing:0.8">Frontera del sistema</text>
+      <text x="750" y="552" style="font-size:13.12px;font-weight:650;fill:#99f6e4;text-anchor:middle;letter-spacing:0.8">Frontera del sistema</text>
+    </g>
+
+    <!-- Base de datos: almacén separado del proceso y fuera de la frontera -->
+    <path d="M 900 560 L 900 638 Q 900 650 912 650 L 990 650" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#md-4-diagrama-contexto-contexto-ar-teal-start)" marker-end="url(#md-4-diagrama-contexto-contexto-ar-teal)" opacity="1"></path>
+    <text x="945" y="638" style="font-size:14.72px;font-weight:650;fill:#0f766e;text-anchor:middle">persistencia</text>
+    <g filter="url(#md-4-diagrama-contexto-contexto-soft-lg)">
+      <path d="M990 610 v72 c0 12 53.7 22 120 22 s120-10 120-22 v-72" fill="#ffffff" stroke="#0f766e" stroke-width="1.4"></path>
+      <ellipse cx="1110" cy="610" rx="120" ry="22" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.4"></ellipse>
+      <path d="M990 646 c0 12 53.7 22 120 22 s120-10 120-22" fill="none" stroke="#0f766e" stroke-opacity=".28"></path>
+      <path d="M990 670 c0 12 53.7 22 120 22 s120-10 120-22" fill="none" stroke="#0f766e" stroke-opacity=".28"></path>
+      <text x="1110" y="640" style="font-size:16px;font-weight:800;fill:#0f766e;text-anchor:middle;letter-spacing:0.5">BASE DE DATOS RELACIONAL</text>
+      <text x="1110" y="662" style="font-size:14.4px;font-weight:550;fill:#64748b;text-anchor:middle">PostgreSQL · 9 tablas · D1–D6</text>
     </g>
 
     <!-- Actores -->
@@ -1882,13 +1890,13 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
     <text x="1055" y="410" style="font-size:14.88px;font-weight:600;fill:#b45309;text-anchor:middle" class="halo" stroke="#ffffff" stroke-width="7.2">reportes, transacciones</text><text x="1055" y="431.6" style="font-size:14.88px;font-weight:600;fill:#b45309;text-anchor:middle" class="halo" stroke="#ffffff" stroke-width="7.2">y alertas</text>
 
     <!-- Flujos Patrocinador -->
-    <path d="M 700 710 L 700 610" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
+    <path d="M 700 710 L 700 560" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
     <g>
     <circle cx="700" cy="670" r="16" fill="#be123c"></circle>
     <text x="700" y="675.76" class="mono" style="font-size:15.04px;font-weight:750;fill:#ffffff;text-anchor:middle">F7</text>
   </g>
     <text x="686" y="626" style="font-size:14.56px;font-weight:600;fill:#be123c;text-anchor:end" class="halo" stroke="#ffffff" stroke-width="7.2">convenios,</text><text x="686" y="647.6" style="font-size:14.56px;font-weight:600;fill:#be123c;text-anchor:end" class="halo" stroke="#ffffff" stroke-width="7.2">publicidad y pagos</text>
-    <path d="M 820 610 L 820 710" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
+    <path d="M 820 560 L 820 710" fill="none" stroke="#be123c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#md-4-diagrama-contexto-contexto-ar-rose)" opacity="1"></path>
     <g>
     <circle cx="820" cy="670" r="16" fill="#be123c"></circle>
     <text x="820" y="675.76" class="mono" style="font-size:15.04px;font-weight:750;fill:#ffffff;text-anchor:middle">F8</text>
@@ -1902,7 +1910,7 @@ Vista de nivel 0: no muestra almacenes ni procesos internos. Su única responsab
 **Figura 1** · Contexto del sistema
 
 **Figura.** FIG. 1
-**Contexto de ConchoGo.** El pasajero demanda, el motoconchista ejecuta, el administrador gobierna y el patrocinador aporta. La base de datos relacional se muestra dentro de la frontera del sistema, con las nueve tablas y los almacenes D1–D6. Los flujos F1–F8 son lógicos: agrupan solicitudes, respuestas y estados, no llamadas HTTP individuales.
+**Contexto de ConchoGo.** El pasajero demanda, el motoconchista ejecuta, el administrador gobierna y el patrocinador aporta. La base de datos relacional se muestra como un almacén separado del proceso y fuera de su frontera, con las nueve tablas y los almacenes D1–D6. Los flujos F1–F8 son lógicos: agrupan solicitudes, respuestas y estados, no llamadas HTTP individuales.
 
 > **Cómo leerlo:** el rectángulo central es la frontera del sistema; las cajas exteriores son actores; las flechas son flujos de datos. Una flecha que entra al sistema es una entrada; una que sale es una salida. La etiqueta describe el contenido, no el protocolo.
 

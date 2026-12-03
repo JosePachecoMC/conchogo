@@ -4,8 +4,8 @@
 
 ## 2026-12-03 · PC-JOSE1 (base de datos en el contexto y 1.7 por preguntas)
 
-- **Resumen:** Se incorporó la base de datos relacional al diagrama de contexto y se sustituyeron las especificaciones Begin – Input – Output – End de 1.7 por las cuatro preguntas solicitadas.
-- **Avance:** Se parcheó directamente el DOCX editado a mano (sin reconstruirlo) para conservar sus correcciones, se reemplazó la imagen del contexto por la que incluye PostgreSQL, nueve tablas y los almacenes D1–D6, y se regeneró el PDF con Word COM. Verificación: 17 de 17 apartados, 12 procesos, 0 errores; DOCX con 9 imágenes, 19 tablas y 0 Begin; PDF de 32 páginas.
+- **Resumen:** Se incorporó la base de datos relacional al diagrama de contexto, separada del proceso y fuera de su frontera, y se sustituyeron las especificaciones Begin – Input – Output – End de 1.7 por las cuatro preguntas solicitadas.
+- **Avance:** Se parcheó directamente el DOCX editado a mano (sin reconstruirlo) para conservar sus correcciones, se reemplazó la imagen del contexto por la que incluye PostgreSQL, nueve tablas y los almacenes D1–D6 fuera de la frontera, y se regeneró el PDF con Word COM. Verificación: 17 de 17 apartados, 12 procesos, 0 errores; DOCX con 9 imágenes, 19 tablas y 0 Begin; PDF de 32 páginas.
 - **Pendiente:** Validar o rehacer los DFD de nivel 1 y 2A/2B/2C; confirmar ediciones, años y URLs de la bibliografía; decidir el framework (Vite recomendado).
 - **Detalle:** [2026-12-03_0306_PC-JOSE1.md](./2026-12-03_0306_PC-JOSE1.md)
 

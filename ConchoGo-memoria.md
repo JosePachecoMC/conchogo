@@ -201,7 +201,7 @@ ConchoGo opera como una aplicación web desarrollada con React, apoyada en una A
 
 ### 1.5.3. Diagrama de contexto
 
-Disponible en `ConchoGo-completo.md` y en `contexto.html`: DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional dentro de la frontera del sistema.
+Disponible en `ConchoGo-completo.md` y en `contexto.html`: DFD nivel 0 con cuatro actores externos, los flujos F1–F8 y la base de datos relacional como almacén separado del proceso, fuera de su frontera.
 
 ### 1.6. DFD por niveles, DFD n1, n2, n3...
 
