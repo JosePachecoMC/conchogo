@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-12-04 · PC-JOSE1 (costos del MVP y 1.7 con Begin/End y preguntas)
+
+- **Resumen:** Se añadieron valores concretos al estudio de factibilidad económica (1.2.1) y las doce fichas de proceso (1.7) pasaron a combinar Begin / Input / Output / End con las cuatro preguntas solicitadas.
+- **Avance:** 1.2.1 estima hosting, base de datos, mapas y correo en US$0,00, dominio opcional por US$12,00 al año, sin pasarela por el pago en efectivo, sin ingresos ni comisión, y un esfuerzo de 240 a 300 horas. Se parcheó el DOCX manual por bloques, se regeneraron web, Markdown y dossier desde el contenido compartido y se exportó el PDF con Word COM. Verificación: 17 de 17 apartados, 12 procesos, 0 errores; DOCX con 9 imágenes, 19 tablas y 12 fichas completas; PDF de 35 páginas sin `[PENDIENTE]`.
+- **Pendiente:** Validar o rehacer los DFD de nivel 1 y 2A/2B/2C; confirmar ediciones, años y URLs de la bibliografía; decidir el framework (Vite recomendado).
+- **Detalle:** [2026-12-04_0229_PC-JOSE1.md](./2026-12-04_0229_PC-JOSE1.md)
+
 ## 2026-12-03 · PC-JOSE1 (base de datos en el contexto y 1.7 por preguntas)
 
 - **Resumen:** Se incorporó la base de datos relacional al diagrama de contexto, separada del proceso y fuera de su frontera, y se sustituyeron las especificaciones Begin – Input – Output – End de 1.7 por las cuatro preguntas solicitadas.
