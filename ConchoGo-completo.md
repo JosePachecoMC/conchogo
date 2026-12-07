@@ -6,7 +6,7 @@
 > diccionarios de datos, inventario de procesos, almacenes y flujos,
 > trazabilidad de los 21 acontecimientos y script SQL completo.
 >
-> Generado el 04/12/2026 desde `src/pages/`. Los diagramas se incluyen como SVG vectorial en cada figura.
+> Generado el 07/12/2026 desde `src/pages/`. Los diagramas se incluyen como SVG vectorial en cada figura.
 
 ## Contenido
 
@@ -545,27 +545,27 @@ Para los pasajeros sin celular con datos se prevé un número de WhatsApp donde 
 
 El equipo son estudiantes con exámenes: se propone una dedicación de 8 a 10 horas por persona y semana, sin asignación real por actividad todavía.
 
-**Económica.** Con el enfoque anterior, la inversión inicial y el costo operativo estimado del MVP son:
+**Económica.** Con el enfoque anterior, la inversión inicial es RD$0,00 y el costo operativo estimado del MVP es:
 
 **Costo estimado del MVP**
 
-| Concepto | Costo estimado (US$) | Observación |
+| Concepto | Costo estimado (RD$) | Observación |
 | --- | --- | --- |
-| Hosting del frontend | `0,00/mes` | Vercel Hobby; 0,00 al año dentro del plan gratuito. |
-| Base de datos y autenticación | `0,00/mes` | Supabase Free; 0,00 al año dentro de los límites del plan. |
-| Mapas | `0,00/mes` | Leaflet con OpenStreetMap; sin clave ni tarjeta. |
-| Dominio | `1,00/mes` | Unos 12,00 al año si se registra un dominio propio; es opcional. |
-| Verificación por correo | `0,00/mes` | Correo transaccional en plan gratuito; el SMS se evita porque cuesta unos US$0,0079 por mensaje. |
-| Pasarela de pago | `0,00` | No aplica: el pago es en efectivo y la plataforma no mueve dinero. |
-| Total | `1,00/mes` | 12,00 al año con dominio propio; 0,00 al año sin dominio. |
+| Alojamiento del frontend | `RD$350,00 / mes` | RD$4.200,00 al año (estimación de plan básico de alojamiento web). |
+| Base de datos y autenticación | `RD$600,00 / mes` | RD$7.200,00 al año (estimación de servicio de base de datos y acceso en la nube). |
+| Mapas | `RD$450,00 / mes` | RD$5.400,00 al año (estimación referencial de servicio de mapas y cálculo de ruta). |
+| Dominio | `RD$60,00 / mes` | RD$720,00 al año por un dominio propio (opcional). |
+| Verificación por correo | `RD$100,00 / mes` | RD$1.200,00 al año (estimación de envío de notificaciones/correos; se evita SMS). |
+| Pasarela de pago | `RD$0,00` | No aplica en el MVP: cobro en efectivo directo al conductor. |
+| Total | `RD$1.560,00 / mes` | RD$18.720,00 al año con dominio; RD$18.000,00 al año (RD$1.500,00 / mes) sin dominio. |
 
-Con estos valores, la inversión inicial es US$0,00 y el costo operativo anual es de US$0,00 a US$12,00 (US$0,00 a US$1,00 al mes), según se registre o no un dominio propio. No se proyectan ingresos en el MVP porque no se cobra comisión ni se busca ganancia; por eso no se calcula punto de equilibrio. El pago del viaje se acuerda y se entrega en efectivo entre pasajero y motoconchista.
+El costo operativo es de RD$1.560,00 al mes (RD$18.720,00 al año) con dominio propio, o de RD$1.500,00 al mes (RD$18.000,00 al año) si se usa el subdominio gratuito del alojamiento. No se proyectan ingresos porque el MVP no cobra comisión ni busca ganancias; por eso no se calcula punto de equilibrio. El pago del viaje se acuerda y se entrega en efectivo entre pasajero y motoconchista.
 
 El esfuerzo estimado del equipo es de 240 a 300 horas (3 integrantes × 8 a 10 horas semanales × 10 semanas). No se valoriza en dinero porque es un aporte académico y no representa un desembolso para el proyecto.
 
 En la etapa de validación no hay comisión por viaje: cobrarla obligaría al conductor a transferir dinero después de cada viaje. El proyecto **no busca ganancias todavía**; los montos de patrocinio se acordarán más adelante.
 
-> **Conclusión y cambios sugeridos.** El proyecto es técnicamente viable como MVP, con una inversión inicial de US$0,00 y un costo operativo anual de US$0,00 a US$12,00. Su viabilidad depende de tres cosas: que la demanda se compruebe en el terreno, que el pago en efectivo se acepte como modelo inicial y que se corrijan las dos contradicciones del documento: (1) con pago en efectivo la plataforma no paga a los motoconchistas, solo registra el estado del pago; (2) el `rol` no se elige en el registro, lo asigna el servidor. Ambas correcciones se aplican en esta versión de la memoria.
+> **Conclusión y cambios sugeridos.** El proyecto es técnicamente viable como MVP, con una inversión inicial de RD$0,00 y un costo operativo anual de RD$18.720,00 con dominio propio (RD$18.000,00 sin dominio). Su viabilidad depende de tres cosas: que la demanda se compruebe en el terreno, que el pago en efectivo se acepte como modelo inicial y que se corrijan las dos contradicciones del documento: (1) con pago en efectivo la plataforma no paga a los motoconchistas, solo registra el estado del pago; (2) el `rol` no se elige en el registro, lo asigna el servidor. Ambas correcciones se aplican en esta versión de la memoria.
 
 **03**
 
@@ -704,235 +704,199 @@ El dossier incluye el [nivel 1 y tres descomposiciones de nivel 2](#parte-5): 2A
 <a id="p2-19-1-7-especificaciones-de-procesos"></a>
 #### 1.7. Especificaciones de procesos
 
-Cada proceso se especifica con la estructura Begin, Input, Output y End, y además responde cuatro preguntas: quién está dando la entrada, quién envía la entrada, dónde se está almacenando la información y a quién le están dando la información. Las respuestas se corresponden con los flujos del diagrama de contexto y con los almacenes D1–D6 del modelo de datos.
+Cada proceso se especifica con un algoritmo en pseudocódigo. Inicio y Fin delimitan el proceso; Mientras y Fin Mientras marcan los ciclos con condición inicial; Bucle y Fin Bucle marcan los ciclos que se repiten al menos una vez; Si, Entonces y De lo contrario forman las decisiones. La línea de trazabilidad indica quién entrega y quién recibe la información y el almacén donde se persiste.
 
 <a id="p2-20-p01-registrar-cuentas"></a>
 ##### P01 · Registrar cuentas
 
-**Begin.** La persona interesada solicita registrarse como pasajero o motoconchista.
+*de: persona/formulario · D1 · a: registrado, administrador*
 
-**Input.** Nombre, correo, teléfono, contraseña y datos del perfil; licencia de conducir si la cuenta es de motoconchista.
-
-**Output.** Cuenta creada en usuario, perfil en pasajero o motoconchista, rol asignado por el servidor y confirmación de registro.
-
-**End.** El proceso termina cuando la cuenta queda creada y, en el caso del motoconchista, el administrador valida la licencia.
-
-**Quién está dando la entrada.** La persona que desea registrarse como pasajero o motoconchista.
-
-**Quién envía la entrada.** El formulario de registro de la aplicación móvil o web.
-
-**Dónde se está almacenando la información.** En las tablas usuario, pasajero y motoconchista, almacén D1.
-
-**A quién le están dando la información.** Al usuario registrado, con la confirmación de su cuenta, y al administrador, que valida el perfil del motoconchista.
+```sql
+Inicio
+  Leer nombre, correo, teléfono, contraseña y perfil
+  Mientras queden campos por validar
+    Validar el campo siguiente
+  Fin Mientras
+  Si los datos son válidos Entonces guardar en D1 y asignar rol
+  De lo contrario rechazar y pedir corrección
+  Fin Si
+Fin
+```
 
 <a id="p2-21-p02-iniciar-sesion"></a>
 ##### P02 · Iniciar sesión
 
-**Begin.** El usuario registrado inicia sesión en la aplicación o en el panel.
+*de: usuario/pantalla · D1 · a: usuario*
 
-**Input.** Correo y contraseña.
-
-**Output.** Sesión autenticada, rol y permisos cargados y acceso a la interfaz correspondiente.
-
-**End.** El proceso termina cuando las credenciales son válidas y se abre la sesión; si no, se rechaza el acceso.
-
-**Quién está dando la entrada.** El usuario registrado.
-
-**Quién envía la entrada.** La pantalla de acceso de la aplicación o del panel.
-
-**Dónde se está almacenando la información.** En la tabla usuario, almacén D1; la sesión se mantiene en el servidor.
-
-**A quién le están dando la información.** Al usuario, con la interfaz correspondiente a su rol.
+```sql
+Inicio
+  Leer correo y contraseña de la pantalla
+  Buscar el usuario en D1 y verificar la credencial
+  Si la credencial es válida Entonces abrir sesión con su rol
+  De lo contrario rechazar el acceso y avisar
+  Fin Si
+Fin
+```
 
 <a id="p2-22-p03-solicitar-viaje"></a>
 ##### P03 · Solicitar viaje
 
-**Begin.** El pasajero solicita un viaje indicando origen y destino.
+*de: pasajero/app · D2 · a: pasajero, conductores*
 
-**Input.** Identificador del pasajero autenticado, origen, destino y fecha y hora de la solicitud.
-
-**Output.** Viaje creado en estado solicitado, confirmación al pasajero y solicitud enviada a la búsqueda de conductores.
-
-**End.** El proceso termina cuando el viaje queda registrado y pasa al proceso de búsqueda.
-
-**Quién está dando la entrada.** El pasajero.
-
-**Quién envía la entrada.** La aplicación móvil del pasajero.
-
-**Dónde se está almacenando la información.** En la tabla viaje, almacén D2, con estado solicitado.
-
-**A quién le están dando la información.** Al pasajero, con la confirmación y el número de solicitud; a los motoconchistas disponibles, con la notificación del viaje.
+```sql
+Inicio
+  Leer pasajero, origen, destino y fecha
+  Validar que origen y destino sean distintos
+  Guardar viaje «solicitado» en D2 y avisar a los conductores
+  Mostrar al pasajero el número de solicitud
+Fin
+```
 
 <a id="p2-23-p04-buscar-conductores"></a>
 ##### P04 · Buscar conductores
 
-**Begin.** El sistema busca motoconchistas disponibles cerca del origen del viaje.
+*de: sistema/API · D1–D2 · a: pasajero, conductores*
 
-**Input.** Identificador del viaje, ubicación del origen y lista de motoconchistas con disponibilidad activa.
-
-**Output.** Lista de candidatos compatibles, solicitud enviada a los conductores y viaje en estado buscando.
-
-**End.** El proceso termina cuando la solicitud se envía a los candidatos o cuando no se encuentra ningún conductor disponible.
-
-**Quién está dando la entrada.** El sistema, a partir de la solicitud registrada por el pasajero.
-
-**Quién envía la entrada.** El servicio de búsqueda de la API.
-
-**Dónde se está almacenando la información.** En las tablas viaje y motoconchista, almacenes D1 y D2, con ubicación y disponibilidad.
-
-**A quién le están dando la información.** Al pasajero, con la lista de conductores cercanos; a los conductores, con la solicitud.
+```sql
+Inicio
+  Leer viaje «solicitado», origen y conductores disponibles
+  Mientras queden candidatos y el viaje siga «buscando»
+    Enviar la solicitud al siguiente candidato
+    Si acepta Entonces asignar y pasar a «asignado»
+    De lo contrario descartar al candidato
+    Fin Si
+  Fin Mientras
+  Si no hay asignación Entonces avisar al pasajero y cerrar
+Fin
+```
 
 <a id="p2-24-p05-asignar-conductor"></a>
 ##### P05 · Asignar conductor
 
-**Begin.** Un motoconchista acepta la solicitud y el sistema lo asigna al viaje.
+*de: conductor/app · D2 · a: ambas partes*
 
-**Input.** Identificador del viaje, identificador del motoconchista y respuesta de aceptación o rechazo.
-
-**Output.** Viaje actualizado en estado asignado, datos del conductor visibles para el pasajero y notificaciones a ambas partes.
-
-**End.** El proceso termina cuando el viaje queda asignado; si el conductor rechaza, el viaje vuelve a la búsqueda.
-
-**Quién está dando la entrada.** El motoconchista que acepta la solicitud.
-
-**Quién envía la entrada.** La aplicación móvil del motoconchista.
-
-**Dónde se está almacenando la información.** En la tabla viaje, almacén D2, con el conductor asignado y el estado asignado.
-
-**A quién le están dando la información.** Al pasajero, con los datos del conductor; al motoconchista, con los datos del pasajero y del recorrido.
+```sql
+Inicio
+  Leer viaje, conductor y respuesta de aceptación
+  Si el viaje sigue disponible Entonces
+    Guardar la asignación en D2 y pasar a «asignado»
+    Notificar a ambas partes los datos de recogida
+  De lo contrario rechazar y liberar al conductor
+  Fin Si
+Fin
+```
 
 <a id="p2-25-p06-cancelar-solicitud"></a>
 ##### P06 · Cancelar solicitud
 
-**Begin.** El pasajero o el motoconchista cancela la solicitud o el viaje.
+*de: actor/app · D2 · a: partes, administrador*
 
-**Input.** Identificador del viaje, identificador del actor que cancela y motivo de la cancelación.
-
-**Output.** Viaje en estado cancelado, disponibilidad del motoconchista restaurada y notificación a las partes.
-
-**End.** El proceso termina cuando la cancelación queda registrada y las partes reciben la confirmación.
-
-**Quién está dando la entrada.** El pasajero o el motoconchista.
-
-**Quién envía la entrada.** La aplicación móvil del actor que cancela.
-
-**Dónde se está almacenando la información.** En la tabla viaje, almacén D2, con estado cancelado, motivo y fecha.
-
-**A quién le están dando la información.** A ambas partes, con la confirmación; al administrador, con el registro de la cancelación.
+```sql
+Inicio
+  Leer viaje, actor que cancela y motivo
+  Si el viaje está activo Entonces
+    Guardar «cancelado» y el motivo en D2
+    Liberar al conductor y avisar a las partes
+  De lo contrario informar que ya está cerrado
+  Fin Si
+Fin
+```
 
 <a id="p2-26-p07-gestionar-viaje"></a>
 ##### P07 · Gestionar viaje
 
-**Begin.** El motoconchista gestiona el estado del viaje durante el recorrido.
+*de: conductor/app · D2 · a: pasajero, administrador*
 
-**Input.** Identificador del viaje, eventos en_camino, inicio y fin, y ubicación y hora de cada evento.
-
-**Output.** Estados del viaje actualizados, información de seguimiento para el pasajero y viaje listo para el cálculo de la tarifa.
-
-**End.** El proceso termina cuando el viaje queda finalizado o cancelado.
-
-**Quién está dando la entrada.** El motoconchista.
-
-**Quién envía la entrada.** La aplicación móvil del motoconchista, mediante los cambios de estado.
-
-**Dónde se está almacenando la información.** En la tabla viaje, almacén D2, con los estados en_camino, en_curso y finalizado.
-
-**A quién le están dando la información.** Al pasajero, con el seguimiento del trayecto; al administrador, con la supervisión del viaje.
+```sql
+Inicio
+  Leer viaje asignado y ubicación inicial
+  Bucle
+    Recibir evento del conductor y su ubicación
+    Guardar el estado en D2 y mostrar el seguimiento
+    Si el evento es «fin» Entonces marcar «finalizado» y Salir
+    De lo contrario mantener «en_camino» o «en_curso»
+    Fin Si
+  Fin Bucle
+Fin
+```
 
 <a id="p2-27-p08-calcular-precio"></a>
 ##### P08 · Calcular precio
 
-**Begin.** El sistema calcula o confirma el precio del viaje.
+*de: sistema/API · D2 · a: ambas partes*
 
-**Input.** Identificador del viaje, distancia estimada o recorrida, tarifa base y reglas de precio, y confirmación del motoconchista al finalizar.
-
-**Output.** Tarifa final registrada en el viaje, monto a pagar mostrado a las partes y estado de cobro pendiente.
-
-**End.** El proceso termina cuando la tarifa queda registrada y el monto se muestra al pasajero y al motoconchista.
-
-**Quién está dando la entrada.** El sistema, con la distancia y la tarifa de referencia, y el motoconchista, al finalizar el recorrido.
-
-**Quién envía la entrada.** El servicio de cálculo de tarifa de la API.
-
-**Dónde se está almacenando la información.** En la tabla viaje, almacén D2, con la tarifa confirmada.
-
-**A quién le están dando la información.** Al pasajero y al motoconchista, con el importe a pagar.
+```sql
+Inicio
+  Leer viaje finalizado, distancia y reglas de tarifa
+  Calcular el importe con la tarifa de referencia
+  Si el conductor confirma Entonces guardar en D2 y marcar pendiente
+  De lo contrario recalcular con la distancia recorrida
+  Fin Si
+  Mostrar el importe a ambas partes
+Fin
+```
 
 <a id="p2-28-p09-registrar-pagos"></a>
 ##### P09 · Registrar pagos
 
-**Begin.** El pasajero paga en efectivo al motoconchista y el sistema registra el pago.
+*de: pasajero/conductor · D3 · a: partes, administrador*
 
-**Input.** Identificador del viaje, monto entregado, confirmación de recepción del motoconchista y corrección del administrador si hay una incidencia.
-
-**Output.** Registro en pago con método efectivo, estado del pago, fecha y confirmación visible para las partes.
-
-**End.** El proceso termina cuando el pago queda registrado y confirmado, o corregido por el administrador.
-
-**Quién está dando la entrada.** El pasajero, que entrega el efectivo, y el motoconchista, que confirma la recepción.
-
-**Quién envía la entrada.** La aplicación móvil del motoconchista y el panel del administrador.
-
-**Dónde se está almacenando la información.** En la tabla pago, almacén D3, con monto, método efectivo y estado.
-
-**A quién le están dando la información.** Al pasajero, con el recibo; al motoconchista, con la confirmación; al administrador, con el reporte de pagos.
+```sql
+Inicio
+  Leer viaje, monto entregado y confirmación del conductor
+  Si el monto coincide con la tarifa Entonces
+    Guardar pago «efectivo» en D3 y emitir recibo
+  De lo contrario registrar la incidencia para corrección
+  Fin Si
+Fin
+```
 
 <a id="p2-29-p10-calificar-servicio"></a>
 ##### P10 · Calificar servicio
 
-**Begin.** El pasajero califica el servicio recibido.
+*de: pasajero/app · D4 · a: conductor, administrador*
 
-**Input.** Identificador del viaje finalizado, puntuación de 1 a 5 y comentario opcional.
-
-**Output.** Registro en calificación, reputación del motoconchista actualizada y confirmación al pasajero.
-
-**End.** El proceso termina cuando la calificación queda registrada.
-
-**Quién está dando la entrada.** El pasajero.
-
-**Quién envía la entrada.** La aplicación móvil del pasajero.
-
-**Dónde se está almacenando la información.** En la tabla calificacion, almacén D4, con puntuación y comentario.
-
-**A quién le están dando la información.** Al motoconchista, con su reputación; al administrador, con los reportes de calidad.
+```sql
+Inicio
+  Leer viaje finalizado, puntuación y comentario opcional
+  Si la puntuación está entre 1 y 5 Entonces
+    Guardar en D4 y actualizar la reputación
+  De lo contrario rechazar y pedir una puntuación válida
+  Fin Si
+Fin
+```
 
 <a id="p2-30-p11-gestionar-patrocinio"></a>
 ##### P11 · Gestionar patrocinio
 
-**Begin.** El patrocinador gestiona un acuerdo comercial o de publicidad.
+*de: aliado/portal · D5–D6 · a: aliado, administrador*
 
-**Input.** Datos del patrocinador, tipo de acuerdo, monto, fecha de inicio, fecha de fin y estado del acuerdo.
-
-**Output.** Registro o actualización en patrocinador y acuerdo_patrocinio, estado del convenio y métricas disponibles para la administración.
-
-**End.** El proceso termina cuando el acuerdo queda registrado o actualizado.
-
-**Quién está dando la entrada.** El patrocinador.
-
-**Quién envía la entrada.** El portal de aliados o el panel del administrador.
-
-**Dónde se está almacenando la información.** En las tablas patrocinador y acuerdo_patrocinio, almacenes D5 y D6.
-
-**A quién le están dando la información.** Al patrocinador, con el estado y las métricas del acuerdo; al administrador, con el control de los convenios.
+```sql
+Inicio
+  Leer aliado, acuerdo, monto y vigencia
+  Si el acuerdo está vigente Entonces guardar en D5–D6
+  De lo contrario archivar y notificar el estado al aliado
+  Fin Si
+Fin
+```
 
 <a id="p2-31-p12-controlar-perfiles"></a>
 ##### P12 · Controlar perfiles
 
-**Begin.** El administrador controla perfiles, supervisa las operaciones y consulta reportes.
+*de: administrador/panel · D1–D4 · a: administrador, usuarios*
 
-**Input.** Credenciales de administrador, filtros de consulta y acción administrativa de alta, edición, suspensión o corrección.
-
-**Output.** Usuarios y perfiles actualizados, reportes operativos y de reputación, y alertas o correcciones registradas.
-
-**End.** El proceso termina cuando la acción administrativa o la consulta queda registrada.
-
-**Quién está dando la entrada.** El administrador.
-
-**Quién envía la entrada.** El panel de administración.
-
-**Dónde se está almacenando la información.** En las tablas usuario, viaje, pago y calificacion, almacenes D1–D4, según la gestión realizada.
-
-**A quién le están dando la información.** Al administrador, con los reportes y la vista DR; a los usuarios afectados, con la notificación de los cambios.
+```sql
+Inicio
+  Leer credenciales del administrador y filtros
+  Bucle sobre las solicitudes y reportes pendientes
+    Revisar el caso y consultar D1–D4
+    Si requiere corrección Entonces dar alta, editar o suspender
+    De lo contrario aprobar y cerrar el caso
+    Fin Si
+  Fin Bucle
+  Mostrar el reporte resultante en el panel
+Fin
+```
 
 <a id="p2-32-1-8-diccionario-de-datos"></a>
 #### 1.8. Diccionario de datos

@@ -112,25 +112,25 @@ Para los pasajeros sin celular con datos se prevé un número de WhatsApp donde 
 
 El equipo son estudiantes con exámenes: se propone una dedicación de 8 a 10 horas por persona y semana, sin asignación real por actividad todavía.
 
-**Económica.** Con el enfoque anterior, la inversión inicial y el costo operativo estimado del MVP son:
+**Económica.** Con el enfoque anterior, la inversión inicial es RD$0,00 y el costo operativo estimado del MVP es:
 
-| Concepto | Costo estimado (US$) | Observación |
+| Concepto | Costo estimado (RD$) | Observación |
 |---|---|---|
-| Hosting del frontend | 0,00/mes | Vercel Hobby; 0,00 al año dentro del plan gratuito. |
-| Base de datos y autenticación | 0,00/mes | Supabase Free; 0,00 al año dentro de los límites del plan. |
-| Mapas | 0,00/mes | Leaflet con OpenStreetMap; sin clave ni tarjeta. |
-| Dominio | 1,00/mes | Unos 12,00 al año si se registra un dominio propio; es opcional. |
-| Verificación por correo | 0,00/mes | Correo transaccional en plan gratuito; el SMS se evita porque cuesta unos US$0,0079 por mensaje. |
-| Pasarela de pago | 0,00 | No aplica: el pago es en efectivo y la plataforma no mueve dinero. |
-| Total | 1,00/mes | 12,00 al año con dominio propio; 0,00 al año sin dominio. |
+| Alojamiento del frontend | RD$350,00 / mes | RD$4.200,00 al año (estimación de plan básico de alojamiento web). |
+| Base de datos y autenticación | RD$600,00 / mes | RD$7.200,00 al año (estimación de servicio de base de datos y acceso en la nube). |
+| Mapas | RD$450,00 / mes | RD$5.400,00 al año (estimación referencial de servicio de mapas y cálculo de ruta). |
+| Dominio | RD$60,00 / mes | RD$720,00 al año por un dominio propio (opcional). |
+| Verificación por correo | RD$100,00 / mes | RD$1.200,00 al año (estimación de envío de notificaciones/correos; se evita SMS). |
+| Pasarela de pago | RD$0,00 | No aplica en el MVP: cobro en efectivo directo al conductor. |
+| Total | RD$1.560,00 / mes | RD$18.720,00 al año con dominio; RD$18.000,00 al año (RD$1.500,00 / mes) sin dominio. |
 
-Con estos valores, la inversión inicial es US$0,00 y el costo operativo anual es de US$0,00 a US$12,00 (US$0,00 a US$1,00 al mes), según se registre o no un dominio propio. No se proyectan ingresos en el MVP porque no se cobra comisión ni se busca ganancia; por eso no se calcula punto de equilibrio. El pago del viaje se acuerda y se entrega en efectivo entre pasajero y motoconchista.
+El costo operativo es de RD$1.560,00 al mes (RD$18.720,00 al año) con dominio propio, o de RD$1.500,00 al mes (RD$18.000,00 al año) si se usa el subdominio gratuito del alojamiento. No se proyectan ingresos porque el MVP no cobra comisión ni busca ganancias; por eso no se calcula punto de equilibrio. El pago del viaje se acuerda y se entrega en efectivo entre pasajero y motoconchista.
 
 El esfuerzo estimado del equipo es de 240 a 300 horas (3 integrantes × 8 a 10 horas semanales × 10 semanas). No se valoriza en dinero porque es un aporte académico y no representa un desembolso para el proyecto.
 
 En la etapa de validación no hay comisión por viaje: cobrarla obligaría al conductor a transferir dinero después de cada viaje. El proyecto **no busca ganancias todavía**; los montos de patrocinio se acordarán más adelante.
 
-**Conclusión y cambios sugeridos.** El proyecto es técnicamente viable como MVP, con una inversión inicial de US$0,00 y un costo operativo anual de US$0,00 a US$12,00. Su viabilidad depende de tres cosas: que la demanda se compruebe en el terreno, que el pago en efectivo se acepte como modelo inicial y que se corrijan las dos contradicciones del documento: (1) con pago en efectivo la plataforma no paga a los motoconchistas, solo registra el estado del pago; (2) el `rol` no se elige en el registro, lo asigna el servidor. Ambas correcciones se aplican en esta versión de la memoria.
+**Conclusión y cambios sugeridos.** El proyecto es técnicamente viable como MVP, con una inversión inicial de RD$0,00 y un costo operativo anual de RD$18.720,00 con dominio propio (RD$18.000,00 sin dominio). Su viabilidad depende de tres cosas: que la demanda se compruebe en el terreno, que el pago en efectivo se acepte como modelo inicial y que se corrijan las dos contradicciones del documento: (1) con pago en efectivo la plataforma no paga a los motoconchistas, solo registra el estado del pago; (2) el `rol` no se elige en el registro, lo asigna el servidor. Ambas correcciones se aplican en esta versión de la memoria.
 
 ### 1.3. Usuarios del sistema
 
@@ -218,18 +218,9 @@ Disponible en `ConchoGo-completo.md` y en `dfd.html`: nivel 1 y tres descomposic
 
 ### 1.7. Especificaciones de procesos
 
-Cada ficha de proceso P01–P12 se ordena con los mismos ocho apartados:
+Cada proceso se especifica con un algoritmo en pseudocódigo. `Inicio` y `Fin` delimitan el proceso; `Mientras` y `Fin Mientras` marcan los ciclos con condición inicial; `Bucle` y `Fin Bucle` marcan los ciclos que se repiten al menos una vez; `Si`, `Entonces`, `De lo contrario` y `Fin Si` forman las decisiones. La línea de trazabilidad indica quién entrega y quién recibe la información y el almacén donde se persiste.
 
-- **Begin.** Situación que dispara el proceso.
-- **Input.** Datos que recibe.
-- **Output.** Resultado que produce.
-- **End.** Condición que lo cierra.
-- **Quién está dando la entrada.** Persona u organización que origina el dato.
-- **Quién envía la entrada.** Aplicación, formulario o servicio que lo transmite.
-- **Dónde se está almacenando la información.** Tabla y almacén D1–D6 donde queda registrada.
-- **A quién le están dando la información.** Persona o rol que recibe el resultado.
-
-Las respuestas se vinculan con los acontecimientos de 1.5.2, los flujos F1–F8 del diagrama de contexto y los almacenes D1–D6. La versión completa, proceso por proceso, está en `ConchoGo-completo.md` y en la memoria DOCX/PDF.
+Los doce algoritmos se vinculan con los acontecimientos de 1.5.2, los flujos F1–F8 del diagrama de contexto y los almacenes D1–D6. La versión completa, proceso por proceso, está en `ConchoGo-completo.md` y en la memoria DOCX/PDF.
 
 ### 1.8. Diccionario de datos
 
