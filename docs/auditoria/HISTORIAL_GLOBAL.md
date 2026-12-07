@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-12-07 · PC-JOSE1 (presentación uniforme del pseudocódigo de 1.7)
+
+- **Resumen:** Se corrigió el aspecto del pseudocódigo de 1.7: cada algoritmo pasó a una tabla de una sola celda con borde fino y fondo claro uniformes, en lugar de bordes y sombreados por párrafo que se escalonaban con la sangría.
+- **Avance:** Bloques de 10,5 pt con interlineado cómodo, cierres alineados con su apertura, filas que no se parten entre páginas y títulos nunca huérfanos. 1.7 vuelve a ocupar las páginas 19–21 del PDF (33 páginas, Carta). DOCX con 31 tablas (19 originales + 12 algoritmos) y 9 imágenes; fuera de 1.2.1 y 1.7, 0 diferencias. Verificación: 17 de 17 apartados, 12 procesos, 0 errores; 0 `US$`, 0 `[PENDIENTE]`, 0 desbordes. Revisión visual: profesional.
+- **Pendiente:** Validar o rehacer los DFD de nivel 1 y 2A/2B/2C; confirmar ediciones, años y URLs de la bibliografía; decidir el framework (Vite recomendado).
+- **Detalle:** [2026-12-07_1344_PC-JOSE1.md](./2026-12-07_1344_PC-JOSE1.md)
+
 ## 2026-12-07 · PC-JOSE1 (factibilidad en RD$ y 1.7 en pseudocódigo)
 
 - **Resumen:** La tabla económica de 1.2.1 pasó a RD$ y las doce fichas de 1.7 se sustituyeron por algoritmos en pseudocódigo con `Inicio`, `Mientras`, `Entonces`, `Fin`, `Bucle` y `De lo contrario`.
