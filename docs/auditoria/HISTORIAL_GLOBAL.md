@@ -2,6 +2,13 @@
 
 Índice cronológico inverso: lo más reciente primero. Cada entrada apunta al informe detallado guardado en esta misma carpeta.
 
+## 2026-12-07 · PC-JOSE1 (factibilidad en RD$ y 1.7 en pseudocódigo)
+
+- **Resumen:** La tabla económica de 1.2.1 pasó a RD$ y las doce fichas de 1.7 se sustituyeron por algoritmos en pseudocódigo con `Inicio`, `Mientras`, `Entonces`, `Fin`, `Bucle` y `De lo contrario`.
+- **Avance:** 1.2.1 estima frontend RD$350,00/mes, base de datos y autenticación RD$600,00/mes, mapas RD$450,00/mes, dominio RD$60,00/mes y correo RD$100,00/mes; total RD$1.560,00/mes y RD$18.720,00/año con dominio, o RD$1.500,00/mes y RD$18.000,00/año sin dominio. Se parcheó el DOCX manual por bloques y se conservaron 19 tablas y 9 imágenes; fuera de 1.2.1 y 1.7 no hubo diferencias. Se regeneraron web, Markdown, dossier y PDF con Word COM. Verificación: 17 de 17 apartados, 12 procesos, 0 errores; DOCX con 12 `Inicio` y 12 `Fin`; PDF de 32 páginas con 1.7 en las páginas 19–21, sin `US$` ni `[PENDIENTE]`.
+- **Pendiente:** Validar o rehacer los DFD de nivel 1 y 2A/2B/2C; confirmar ediciones, años y URLs de la bibliografía; decidir el framework (Vite recomendado).
+- **Detalle:** [2026-12-07_1321_PC-JOSE1.md](./2026-12-07_1321_PC-JOSE1.md)
+
 ## 2026-12-04 · PC-JOSE1 (costos del MVP y 1.7 con Begin/End y preguntas)
 
 - **Resumen:** Se añadieron valores concretos al estudio de factibilidad económica (1.2.1) y las doce fichas de proceso (1.7) pasaron a combinar Begin / Input / Output / End con las cuatro preguntas solicitadas.
